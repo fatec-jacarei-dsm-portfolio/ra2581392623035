@@ -20,7 +20,14 @@ Sou apaixonada por tecnologia e estou iniciando minha trajetória na área de de
 ## 📂 Projetos
 
 ### 📌 Projetos Acadêmicos
-Em breve estarei adicionando meus projetos desenvolvidos durante a graduação.
+Projetos desenvolvidos durante a graduação.
+
+<br>
+1º Semestre 
+
+- https://github.com/Tech0wl-2026/ABP-Tech0wl
+
+</br>
 
 ### 📌 Projetos Pessoais
 Em breve estarei publicando projetos para praticar e demonstrar meus conhecimentos.
@@ -28,8 +35,9 @@ Em breve estarei publicando projetos para praticar e demonstrar meus conheciment
 ## 📫 Contato
 
 - LinkedIn: --
-- E-mail: sophiabertucci9@gmail.com
+- E-mail: sophiabertucci4110@gmail.com
 
 ---
 
 ⭐ Obrigada por visitar meu perfil!
+
